@@ -1,0 +1,22 @@
+company: "PhonePe"
+auto_draft_max_amount_inr: 500
+high_risk_amount_inr: 2500
+min_retrieval_confidence: 0.50
+min_extraction_confidence: 0.70
+max_clarification_turns: 2
+frustration_escalation_threshold: 0.70
+require_log_match: true
+default_sla_hours:
+  P0: 2
+  P1: 8
+  P2: 24
+company_specific:
+  enable_tat_clock: true
+  default_upi_tat_days: 5
+  auto_escalate_ombudsman_days: 30
+  frustration_escalation_threshold: 0.65
+  high_risk_dispute_types:
+    - "unauthorised_debit"
+    - "wrong_recipient"
+    - "ombudsman_threat"
+    - "account_blocked"

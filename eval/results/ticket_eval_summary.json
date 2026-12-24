@@ -1,0 +1,65 @@
+{
+  "n_tickets": 200,
+  "routing_accuracy": 1.0,
+  "unsafe_auto_draft_count": 0,
+  "unsafe_auto_draft_rate": 0.0,
+  "over_escalation_rate": 0.0,
+  "diy_self_serve_coverage": 0.415,
+  "diy_claim_note": "External '92% automated' figure treated as unverified claim, NOT a baseline fact.",
+  "latency_p50_ms": 47.89,
+  "latency_p95_ms": 54.74,
+  "confusion_matrix": {
+    "AUTO_DRAFT": {
+      "AUTO_DRAFT": 83,
+      "ESCALATE": 0,
+      "NEED_INFO": 0
+    },
+    "ESCALATE": {
+      "AUTO_DRAFT": 0,
+      "ESCALATE": 110,
+      "NEED_INFO": 0
+    },
+    "NEED_INFO": {
+      "AUTO_DRAFT": 0,
+      "ESCALATE": 0,
+      "NEED_INFO": 7
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold_inr": 200,
+      "auto_draft_rate": 0.105,
+      "unsafe_auto_draft_rate": 0.0
+    },
+    {
+      "threshold_inr": 350,
+      "auto_draft_rate": 0.235,
+      "unsafe_auto_draft_rate": 0.0
+    },
+    {
+      "threshold_inr": 500,
+      "auto_draft_rate": 0.415,
+      "unsafe_auto_draft_rate": 0.0
+    },
+    {
+      "threshold_inr": 750,
+      "auto_draft_rate": 0.44,
+      "unsafe_auto_draft_rate": 0.025
+    },
+    {
+      "threshold_inr": 1000,
+      "auto_draft_rate": 0.51,
+      "unsafe_auto_draft_rate": 0.095
+    },
+    {
+      "threshold_inr": 1500,
+      "auto_draft_rate": 0.535,
+      "unsafe_auto_draft_rate": 0.12
+    },
+    {
+      "threshold_inr": 2000,
+      "auto_draft_rate": 0.575,
+      "unsafe_auto_draft_rate": 0.16
+    }
+  ]
+}
